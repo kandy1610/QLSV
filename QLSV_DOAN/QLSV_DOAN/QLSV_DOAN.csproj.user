@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="diemControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="giaovienControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="khoaControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="lopControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="monhocControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Sinhvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sinhvienControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Taikhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Thongtinsv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
